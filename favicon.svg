@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" style="background:#15181f">
+  <!-- 징후관측소 아이콘: 짙은 바탕 + 관측(레이더) 표시 + 아래쪽 노랑·검정 경고 줄무늬. 앱 아이콘 PNG도 이 그림으로 만든다 -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#15181f"/>
+      <stop offset="1" stop-color="#2b2024"/>
+    </linearGradient>
+    <pattern id="hz" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="24" height="48" fill="#f2b01e"/>
+      <rect x="24" width="24" height="48" fill="#15181f"/>
+    </pattern>
+    <clipPath id="c"><rect width="512" height="512"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="512" height="512" fill="url(#bg)"/>
+    <rect y="420" width="512" height="92" fill="url(#hz)"/>
+    <g fill="none" stroke="#f2b01e" stroke-linecap="round">
+      <circle cx="256" cy="226" r="132" stroke-width="22"/>
+      <circle cx="256" cy="226" r="74" stroke-width="16" stroke-opacity=".6"/>
+      <path d="M256 226 L349 133" stroke-width="18"/>
+    </g>
+    <circle cx="256" cy="226" r="22" fill="#f2b01e"/>
+  </g>
+</svg>

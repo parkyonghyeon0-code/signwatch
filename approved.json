@@ -1,0 +1,162 @@
+{
+  "approvedBy": "자동 갱신",
+  "approvedAt": "2026-12-13T10:25:57.169Z",
+  "reason": "조건부 자동 갱신: 모든 자료 정상 관측, 이전 승인과 같은 내용 (2027-01-04T00:00:00+09:00까지 운영)",
+  "autoApproved": true,
+  "humanApproval": {
+    "approvedBy": "rdady",
+    "approvedAt": "2026-12-08T12:38:07.770Z"
+  },
+  "basedOn": {
+    "statusUpdatedAt": "2026-12-13T10:25:57.050Z",
+    "indexUpdatedAt": "2026-12-13T10:25:57.088Z",
+    "baselineApprovedAt": "2026-12-06"
+  },
+  "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 숫자는 전쟁 발생 확률이 아닙니다.",
+  "index": {
+    "state": "계산됨",
+    "score": 0,
+    "stage": "관찰",
+    "notice": "전쟁 발생 확률이 아닙니다. 기준 상태와 다르게 관측된 신호를 요약한 관측 징후 지수입니다. 점수 계산식은 임의로 정한 값입니다.",
+    "caps": [],
+    "independentEvidence": {
+      "count": 0,
+      "domains": []
+    },
+    "coverage": {
+      "observed": 7,
+      "total": 7,
+      "notConnected": [
+        "항공 운항(인천공항, 평소 수준을 기록하는 중)"
+      ],
+      "note": "관측되지 않은 자료는 점수에 0으로 들어갑니다. 커버리지가 낮으면 실제보다 낮게 나올 수 있습니다."
+    },
+    "method": "기준 상태와 다르게 관측된 정부마다 영역 점수(여행경보 25점, 항공 당국 공지 20점)를 한 번씩 더합니다. 같은 정부의 여러 신호는 하나로 셉니다. 근거가 한 영역뿐이면 최대 69점, 90점 이상은 개발자 승인이 필요해 현재 최대 89점입니다. 점수는 모두 임의로 정한 값입니다."
+  },
+  "sources": [
+    {
+      "source": "us",
+      "domain": "여행경보",
+      "issuer": "미국 국무부",
+      "government": "미국",
+      "state": "정상 관측",
+      "fact": {
+        "text": "원문 제목: \"South Korea - Level 1: Exercise Normal Precautions\"",
+        "sourceUpdatedAt": "2025-05-28T00:00:00Z"
+      },
+      "deviations": [],
+      "reason": null,
+      "lastOkAt": "2026-12-13T10:25:00.435Z",
+      "pageUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
+      "url": "https://cadataapi.state.gov/api/XMLTravelAdvisories",
+      "attribution": "U.S. Department of State, Travel Advisories"
+    },
+    {
+      "source": "uk",
+      "domain": "여행경보",
+      "issuer": "영국 외교부",
+      "government": "영국",
+      "state": "정상 관측",
+      "fact": {
+        "text": "경고 표시 없음",
+        "detail": "최근 변경 설명: \"Updated information on K-ETA exemptions (‘Entry requirements’ page).\"",
+        "sourceUpdatedAt": "2026-12-09T10:33:38+00:00"
+      },
+      "deviations": [],
+      "reason": null,
+      "lastOkAt": "2026-12-13T10:25:01.259Z",
+      "pageUrl": "https://www.gov.uk/foreign-travel-advice/south-korea",
+      "url": "https://www.gov.uk/api/content/foreign-travel-advice/south-korea",
+      "attribution": "UK Foreign, Commonwealth & Development Office (Open Government Licence v3.0)"
+    },
+    {
+      "source": "ca",
+      "domain": "여행경보",
+      "issuer": "캐나다 외교부",
+      "government": "캐나다",
+      "state": "정상 관측",
+      "fact": {
+        "text": "원문 문구: \"Exercise normal security precautions\" (단계 0)",
+        "sourceUpdatedAt": "2026-11-27 07:45:00"
+      },
+      "deviations": [],
+      "reason": null,
+      "lastOkAt": "2026-12-13T10:25:01.450Z",
+      "pageUrl": "https://travel.gc.ca/destinations/south-korea",
+      "url": "https://data.international.gc.ca/travel-voyage/index-updated.json",
+      "attribution": "Contains information licensed under the Open Government Licence – Canada (Global Affairs Canada, Travel Advice and Advisories)"
+    },
+    {
+      "source": "jp",
+      "domain": "여행경보",
+      "issuer": "일본 외무성",
+      "government": "일본",
+      "state": "정상 관측",
+      "fact": {
+        "text": "위험 정보 없음 (레벨 0)"
+      },
+      "deviations": [],
+      "reason": null,
+      "lastOkAt": "2026-12-13T10:25:02.059Z",
+      "pageUrl": "https://www.anzen.mofa.go.jp/",
+      "url": "https://www.ezairyu.mofa.go.jp/opendata/country/0082L.xml",
+      "attribution": "出典：外務省 海外安全情報オープンデータ（징후관측소가 위험 단계 항목만 추출·가공）"
+    },
+    {
+      "source": "cn",
+      "domain": "여행경보",
+      "issuer": "중국 외교부",
+      "government": "중국",
+      "state": "정상 관측",
+      "fact": {
+        "text": "최근 안전 알림 15건 중 한국 관련 0건",
+        "items": []
+      },
+      "deviations": [],
+      "reason": null,
+      "lastOkAt": "2026-12-13T10:25:02.194Z",
+      "pageUrl": "https://cs.mfa.gov.cn/aqtx/",
+      "url": "https://cs.mfa.gov.cn/aqtx/",
+      "attribution": "中华人民共和国外交部 中国领事服务网 安全提醒 (제목·링크·날짜만 인용)"
+    },
+    {
+      "source": "easa",
+      "domain": "항공 당국 공지",
+      "issuer": "유럽항공안전청(EASA)",
+      "government": "유럽연합",
+      "state": "정상 관측",
+      "fact": {
+        "text": "유효한 한반도 관련 공지 0건 (철회된 공지 1건)",
+        "items": []
+      },
+      "deviations": [],
+      "reason": null,
+      "lastOkAt": "2026-12-13T10:25:04.054Z",
+      "pageUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
+      "attribution": "Source: European Union Aviation Safety Agency (EASA), Conflict Zone Information Bulletins"
+    },
+    {
+      "source": "faa",
+      "domain": "항공 당국 공지",
+      "issuer": "미국 연방항공청(FAA)",
+      "government": "미국",
+      "state": "정상 관측",
+      "fact": {
+        "text": "한반도 관련 항목 4개",
+        "items": [
+          "Korea, North",
+          "Federal Aviation Administration (FAA) Flight Routing Authorization Requirements for North Korea in United States Territorial Airspace",
+          "Special Federal Aviation Regulation (SFAR) 79 – Prohibition Against Certain Flights in the Pyongyang Flight Information Region (FIR) (ZKKP)",
+          "KICZ NOTAM A0003/24 — Security — Pyongyang Pointer"
+        ]
+      },
+      "deviations": [],
+      "reason": null,
+      "lastOkAt": "2026-12-13T10:25:04.171Z",
+      "pageUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions",
+      "url": "https://www.faa.gov/air_traffic/publications/us_restrictions",
+      "attribution": "Source: U.S. Federal Aviation Administration, Prohibitions, Restrictions and Notices"
+    }
+  ]
+}
