@@ -1,6 +1,6 @@
 {
   "approvedBy": "자동 갱신",
-  "approvedAt": "2026-12-14T15:04:20.173Z",
+  "approvedAt": "2026-12-14T16:06:51.582Z",
   "reason": "조건부 자동 갱신: 모든 자료 정상 관측, 이전 승인과 같은 내용 (2027-01-04T00:00:00+09:00까지 운영)",
   "autoApproved": true,
   "humanApproval": {
@@ -8,11 +8,11 @@
     "approvedAt": "2026-12-13T15:07:58.119Z"
   },
   "basedOn": {
-    "statusUpdatedAt": "2026-12-14T15:04:20.026Z",
-    "indexUpdatedAt": "2026-12-14T15:04:20.069Z",
+    "statusUpdatedAt": "2026-12-14T16:06:51.449Z",
+    "indexUpdatedAt": "2026-12-14T16:06:51.490Z",
     "baselineApprovedAt": "2026-12-13"
   },
-  "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 숫자는 전쟁 발생 확률이 아닙니다.",
+  "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 단계는 전쟁 발생 확률이 아닙니다.",
   "index": {
     "state": "계산됨",
     "score": 0,
@@ -29,9 +29,9 @@
       "notConnected": [
         "항공 운항(인천공항, 평소 수준을 기록하는 중)"
       ],
-      "note": "관측되지 않은 자료는 점수에 0으로 들어갑니다. 커버리지가 낮으면 실제보다 낮게 나올 수 있습니다."
+      "note": "관측되지 않은 자료는 판정에 들어가지 않습니다. 커버리지가 낮으면 실제보다 낮은 단계로 나올 수 있습니다."
     },
-    "method": "기준 상태와 다르게 관측된 것을 나라마다 더합니다. 여행경보(항공 당국 공지 포함)나 외국 항공사 운항 중단이 있는 나라는 25점, 둘 다 있으면 35점입니다. 한 나라의 여행경보와 항공 당국 공지는 둘 다 달라져도 한 번만 셉니다. 항공사 운항은 아직 실시간 반영 전입니다. 90점 이상은 운영자 승인이 필요해 현재 최대 89점입니다. 점수는 모두 임의로 정한 값입니다."
+    "method": "기준 상태와 다르게 관측된 것이 있는 나라를 셉니다. 대상은 여행경보(항공 당국 공지 포함)와 외국 항공사 운항 중단이며, 한 나라는 근거 하나로 봅니다. 항공사 운항은 아직 실시간 반영 전입니다. 단계를 나누는 기준은 임의로 정한 것입니다."
   },
   "sources": [
     {
@@ -46,7 +46,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-14T15:04:14.723Z",
+      "lastOkAt": "2026-12-14T16:06:43.707Z",
       "pageUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
       "url": "https://cadataapi.state.gov/api/XMLTravelAdvisories",
       "attribution": "U.S. Department of State, Travel Advisories"
@@ -64,7 +64,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-14T15:04:15.455Z",
+      "lastOkAt": "2026-12-14T16:06:44.860Z",
       "pageUrl": "https://www.gov.uk/foreign-travel-advice/south-korea",
       "url": "https://www.gov.uk/api/content/foreign-travel-advice/south-korea",
       "attribution": "UK Foreign, Commonwealth & Development Office (Open Government Licence v3.0)"
@@ -81,7 +81,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-14T15:04:15.666Z",
+      "lastOkAt": "2026-12-14T16:06:45.921Z",
       "pageUrl": "https://travel.gc.ca/destinations/south-korea",
       "url": "https://data.international.gc.ca/travel-voyage/index-updated.json",
       "attribution": "Contains information licensed under the Open Government Licence – Canada (Global Affairs Canada, Travel Advice and Advisories)"
@@ -97,7 +97,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-14T15:04:16.742Z",
+      "lastOkAt": "2026-12-14T16:06:47.075Z",
       "pageUrl": "https://www.anzen.mofa.go.jp/",
       "url": "https://www.ezairyu.mofa.go.jp/opendata/country/0082L.xml",
       "attribution": "出典：外務省 海外安全情報オープンデータ（징후관측소가 위험 단계 항목만 추출·가공）"
@@ -114,7 +114,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-14T15:04:16.963Z",
+      "lastOkAt": "2026-12-14T16:06:48.590Z",
       "pageUrl": "https://www.nederlandwereldwijd.nl/reisadvies/zuid-korea",
       "url": "https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/KOR/traveladvice?output=json",
       "attribution": "Bron: Ministerie van Buitenlandse Zaken (NederlandWereldwijd)"
@@ -131,7 +131,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-14T15:04:17.912Z",
+      "lastOkAt": "2026-12-14T16:06:49.686Z",
       "pageUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "attribution": "Source: European Union Aviation Safety Agency (EASA), Conflict Zone Information Bulletins"
@@ -153,7 +153,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-14T15:04:17.950Z",
+      "lastOkAt": "2026-12-14T16:06:49.991Z",
       "pageUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "url": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "attribution": "Source: U.S. Federal Aviation Administration, Prohibitions, Restrictions and Notices"
