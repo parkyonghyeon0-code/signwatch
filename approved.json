@@ -1,6 +1,6 @@
 {
   "approvedBy": "자동 갱신",
-  "approvedAt": "2026-12-15T06:03:43.656Z",
+  "approvedAt": "2026-12-15T08:24:30.141Z",
   "reason": "조건부 자동 갱신: 모든 자료 정상 관측, 이전 승인과 같은 내용 (2027-01-04T00:00:00+09:00까지 운영)",
   "autoApproved": true,
   "humanApproval": {
@@ -8,8 +8,8 @@
     "approvedAt": "2026-12-13T15:07:58.119Z"
   },
   "basedOn": {
-    "statusUpdatedAt": "2026-12-15T06:03:43.547Z",
-    "indexUpdatedAt": "2026-12-15T06:03:43.580Z",
+    "statusUpdatedAt": "2026-12-15T08:24:30.007Z",
+    "indexUpdatedAt": "2026-12-15T08:24:30.042Z",
     "baselineApprovedAt": "2026-12-13"
   },
   "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 단계는 전쟁 발생 확률이 아닙니다.",
@@ -46,7 +46,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-15T06:02:47.000Z",
+      "lastOkAt": "2026-12-15T08:24:09.420Z",
       "pageUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
       "url": "https://cadataapi.state.gov/api/XMLTravelAdvisories",
       "attribution": "U.S. Department of State, Travel Advisories"
@@ -64,7 +64,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-15T06:02:48.310Z",
+      "lastOkAt": "2026-12-15T08:24:10.158Z",
       "pageUrl": "https://www.gov.uk/foreign-travel-advice/south-korea",
       "url": "https://www.gov.uk/api/content/foreign-travel-advice/south-korea",
       "attribution": "UK Foreign, Commonwealth & Development Office (Open Government Licence v3.0)"
@@ -81,7 +81,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-15T06:02:48.601Z",
+      "lastOkAt": "2026-12-15T08:24:11.888Z",
       "pageUrl": "https://travel.gc.ca/destinations/south-korea",
       "url": "https://data.international.gc.ca/travel-voyage/index-updated.json",
       "attribution": "Contains information licensed under the Open Government Licence – Canada (Global Affairs Canada, Travel Advice and Advisories)"
@@ -97,7 +97,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-15T06:02:49.238Z",
+      "lastOkAt": "2026-12-15T08:24:13.017Z",
       "pageUrl": "https://www.anzen.mofa.go.jp/",
       "url": "https://www.ezairyu.mofa.go.jp/opendata/country/0082L.xml",
       "attribution": "出典：外務省 海外安全情報オープンデータ（징후관측소가 위험 단계 항목만 추출·가공）"
@@ -114,7 +114,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-15T06:02:49.854Z",
+      "lastOkAt": "2026-12-15T08:24:14.249Z",
       "pageUrl": "https://www.nederlandwereldwijd.nl/reisadvies/zuid-korea",
       "url": "https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/KOR/traveladvice?output=json",
       "attribution": "Bron: Ministerie van Buitenlandse Zaken (NederlandWereldwijd)"
@@ -131,7 +131,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-15T06:02:50.572Z",
+      "lastOkAt": "2026-12-15T08:24:15.120Z",
       "pageUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "attribution": "Source: European Union Aviation Safety Agency (EASA), Conflict Zone Information Bulletins"
@@ -153,7 +153,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-15T06:02:50.703Z",
+      "lastOkAt": "2026-12-15T08:24:23.871Z",
       "pageUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "url": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "attribution": "Source: U.S. Federal Aviation Administration, Prohibitions, Restrictions and Notices"
