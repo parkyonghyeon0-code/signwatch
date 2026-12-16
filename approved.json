@@ -1,6 +1,6 @@
 {
   "approvedBy": "자동 갱신",
-  "approvedAt": "2026-12-16T13:22:41.275Z",
+  "approvedAt": "2026-12-16T19:04:34.451Z",
   "reason": "조건부 자동 갱신: 모든 자료 정상 관측, 이전 승인과 같은 내용 (2027-01-04T00:00:00+09:00까지 운영)",
   "autoApproved": true,
   "humanApproval": {
@@ -8,8 +8,8 @@
     "approvedAt": "2026-12-15T14:41:35.375Z"
   },
   "basedOn": {
-    "statusUpdatedAt": "2026-12-16T13:22:41.104Z",
-    "indexUpdatedAt": "2026-12-16T13:22:41.169Z",
+    "statusUpdatedAt": "2026-12-16T19:04:34.331Z",
+    "indexUpdatedAt": "2026-12-16T19:04:34.367Z",
     "baselineApprovedAt": "2026-12-13"
   },
   "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 단계는 전쟁 발생 확률이 아닙니다.",
@@ -44,7 +44,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-16T13:22:30.770Z",
+      "lastOkAt": "2026-12-16T19:03:46.262Z",
       "pageUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
       "url": "https://cadataapi.state.gov/api/XMLTravelAdvisories",
       "attribution": "U.S. Department of State, Travel Advisories"
@@ -62,7 +62,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-16T13:22:31.548Z",
+      "lastOkAt": "2026-12-16T19:03:47.244Z",
       "pageUrl": "https://www.gov.uk/foreign-travel-advice/south-korea",
       "url": "https://www.gov.uk/api/content/foreign-travel-advice/south-korea",
       "attribution": "UK Foreign, Commonwealth & Development Office (Open Government Licence v3.0)"
@@ -79,7 +79,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-16T13:22:31.789Z",
+      "lastOkAt": "2026-12-16T19:03:47.877Z",
       "pageUrl": "https://travel.gc.ca/destinations/south-korea",
       "url": "https://data.international.gc.ca/travel-voyage/index-updated.json",
       "attribution": "Contains information licensed under the Open Government Licence – Canada (Global Affairs Canada, Travel Advice and Advisories)"
@@ -95,7 +95,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-16T13:22:32.703Z",
+      "lastOkAt": "2026-12-16T19:03:48.730Z",
       "pageUrl": "https://www.anzen.mofa.go.jp/",
       "url": "https://www.ezairyu.mofa.go.jp/opendata/country/0082L.xml",
       "attribution": "出典：外務省 海外安全情報オープンデータ（징후관측소가 위험 단계 항목만 추출·가공）"
@@ -112,7 +112,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-16T13:22:34.093Z",
+      "lastOkAt": "2026-12-16T19:03:50.484Z",
       "pageUrl": "https://www.nederlandwereldwijd.nl/reisadvies/zuid-korea",
       "url": "https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/KOR/traveladvice?output=json",
       "attribution": "Bron: Ministerie van Buitenlandse Zaken (NederlandWereldwijd)"
@@ -129,7 +129,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-16T13:22:34.949Z",
+      "lastOkAt": "2026-12-16T19:03:51.741Z",
       "pageUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "attribution": "Source: European Union Aviation Safety Agency (EASA), Conflict Zone Information Bulletins"
@@ -151,7 +151,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-16T13:22:35.487Z",
+      "lastOkAt": "2026-12-16T19:03:51.956Z",
       "pageUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "url": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "attribution": "Source: U.S. Federal Aviation Administration, Prohibitions, Restrictions and Notices"
@@ -167,7 +167,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-16T11:07:50.227Z",
+      "lastOkAt": "2026-12-16T19:04:16.058Z",
       "pageUrl": "https://www.data.go.kr/data/15140153/openapi.do",
       "url": "https://www.data.go.kr/data/15140153/openapi.do",
       "attribution": "출처: 인천국제공항공사, 항공기 운항 현황 상세 조회 (공공데이터포털)"
