@@ -1,10 +1,10 @@
 {
   "approvedBy": "parkyonghyeon0-code",
-  "approvedAt": "2026-12-21T09:01:33.617Z",
-  "reason": "캐나다 외교부 소식",
+  "approvedAt": "2026-12-21T09:54:27.288Z",
+  "reason": "인천항공 운항",
   "basedOn": {
-    "statusUpdatedAt": "2026-12-21T07:47:47.414Z",
-    "indexUpdatedAt": "2026-12-21T07:47:47.450Z",
+    "statusUpdatedAt": "2026-12-21T09:24:39.812Z",
+    "indexUpdatedAt": "2026-12-21T09:24:39.863Z",
     "baselineApprovedAt": "2026-12-13"
   },
   "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 단계는 전쟁 발생 확률이 아닙니다.",
@@ -39,7 +39,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T07:47:09.920Z",
+      "lastOkAt": "2026-12-21T09:23:27.073Z",
       "pageUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
       "url": "https://cadataapi.state.gov/api/XMLTravelAdvisories",
       "attribution": "U.S. Department of State, Travel Advisories"
@@ -57,7 +57,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T07:47:10.592Z",
+      "lastOkAt": "2026-12-21T09:23:28.753Z",
       "pageUrl": "https://www.gov.uk/foreign-travel-advice/south-korea",
       "url": "https://www.gov.uk/api/content/foreign-travel-advice/south-korea",
       "attribution": "UK Foreign, Commonwealth & Development Office (Open Government Licence v3.0)"
@@ -67,11 +67,14 @@
       "domain": "여행경보",
       "issuer": "캐나다 외교부",
       "government": "캐나다",
-      "state": "관측 불가",
-      "fact": null,
+      "state": "정상 관측",
+      "fact": {
+        "text": "원문 문구: \"Exercise normal security precautions\" (단계 0)",
+        "sourceUpdatedAt": "2026-11-27 07:45:00"
+      },
       "deviations": [],
-      "reason": "최근 수집 실패: TypeError: fetch failed",
-      "lastOkAt": "2026-12-21T05:19:53.480Z",
+      "reason": null,
+      "lastOkAt": "2026-12-21T09:23:28.896Z",
       "pageUrl": "https://travel.gc.ca/destinations/south-korea",
       "url": "https://data.international.gc.ca/travel-voyage/index-updated.json",
       "attribution": "Contains information licensed under the Open Government Licence – Canada (Global Affairs Canada, Travel Advice and Advisories)"
@@ -87,7 +90,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T07:47:21.979Z",
+      "lastOkAt": "2026-12-21T09:23:29.318Z",
       "pageUrl": "https://www.anzen.mofa.go.jp/",
       "url": "https://www.ezairyu.mofa.go.jp/opendata/country/0082L.xml",
       "attribution": "出典：外務省 海外安全情報オープンデータ（징후관측소가 위험 단계 항목만 추출·가공）"
@@ -104,7 +107,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T07:47:22.429Z",
+      "lastOkAt": "2026-12-21T09:23:29.653Z",
       "pageUrl": "https://www.nederlandwereldwijd.nl/reisadvies/zuid-korea",
       "url": "https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/KOR/traveladvice?output=json",
       "attribution": "Bron: Ministerie van Buitenlandse Zaken (NederlandWereldwijd)"
@@ -121,7 +124,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T07:47:23.190Z",
+      "lastOkAt": "2026-12-21T09:23:30.350Z",
       "pageUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "attribution": "Source: European Union Aviation Safety Agency (EASA), Conflict Zone Information Bulletins"
@@ -143,7 +146,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T07:47:23.375Z",
+      "lastOkAt": "2026-12-21T09:23:30.471Z",
       "pageUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "url": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "attribution": "Source: U.S. Federal Aviation Administration, Prohibitions, Restrictions and Notices"
@@ -153,12 +156,10 @@
       "domain": "항공사 운항",
       "issuer": "외국 항공사 (인천공항 운항 자료)",
       "government": "외국 항공사",
-      "state": "정상 관측",
-      "fact": {
-        "text": "지켜보는 외국 항공사 24곳 중 인천 운항이 끊긴 곳 0곳"
-      },
+      "state": "관측 불가",
+      "fact": null,
       "deviations": [],
-      "reason": null,
+      "reason": "운항 자료를 확인하지 못한 날짜: 2026-12-23",
       "lastOkAt": "2026-12-21T05:20:21.129Z",
       "pageUrl": "https://www.data.go.kr/data/15140153/openapi.do",
       "url": "https://www.data.go.kr/data/15140153/openapi.do",
@@ -167,7 +168,7 @@
   ],
   "flights": {
     "serviceDate": "2026-12-21",
-    "collectedAt": "2026-12-21T05:20:12.865Z",
+    "collectedAt": "2026-12-21T09:23:48.609Z",
     "attribution": "출처: 인천국제공항공사, 항공기 운항 현황 상세 조회 (공공데이터포털)",
     "url": "https://www.data.go.kr/data/15140153/openapi.do",
     "countries": [
