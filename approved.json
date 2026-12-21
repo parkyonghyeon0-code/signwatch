@@ -1,15 +1,10 @@
 {
-  "approvedBy": "자동 갱신",
-  "approvedAt": "2026-12-21T05:20:41.685Z",
-  "reason": "조건부 자동 갱신: 모든 자료 정상 관측, 이전 승인과 같은 내용 (2027-01-04T00:00:00+09:00까지 운영)",
-  "autoApproved": true,
-  "humanApproval": {
-    "approvedBy": "parkyonghyeon0-code",
-    "approvedAt": "2026-12-21T03:20:34.864Z"
-  },
+  "approvedBy": "parkyonghyeon0-code",
+  "approvedAt": "2026-12-21T09:01:33.617Z",
+  "reason": "캐나다 외교부 소식",
   "basedOn": {
-    "statusUpdatedAt": "2026-12-21T05:20:41.546Z",
-    "indexUpdatedAt": "2026-12-21T05:20:41.585Z",
+    "statusUpdatedAt": "2026-12-21T07:47:47.414Z",
+    "indexUpdatedAt": "2026-12-21T07:47:47.450Z",
     "baselineApprovedAt": "2026-12-13"
   },
   "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 단계는 전쟁 발생 확률이 아닙니다.",
@@ -24,7 +19,7 @@
       "domains": []
     },
     "coverage": {
-      "observed": 8,
+      "observed": 7,
       "total": 8,
       "notConnected": [],
       "note": "관측되지 않은 자료는 판정에 들어가지 않습니다. 커버리지가 낮으면 실제보다 낮은 단계로 나올 수 있습니다."
@@ -44,7 +39,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T05:19:50.538Z",
+      "lastOkAt": "2026-12-21T07:47:09.920Z",
       "pageUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
       "url": "https://cadataapi.state.gov/api/XMLTravelAdvisories",
       "attribution": "U.S. Department of State, Travel Advisories"
@@ -62,7 +57,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T05:19:52.814Z",
+      "lastOkAt": "2026-12-21T07:47:10.592Z",
       "pageUrl": "https://www.gov.uk/foreign-travel-advice/south-korea",
       "url": "https://www.gov.uk/api/content/foreign-travel-advice/south-korea",
       "attribution": "UK Foreign, Commonwealth & Development Office (Open Government Licence v3.0)"
@@ -72,13 +67,10 @@
       "domain": "여행경보",
       "issuer": "캐나다 외교부",
       "government": "캐나다",
-      "state": "정상 관측",
-      "fact": {
-        "text": "원문 문구: \"Exercise normal security precautions\" (단계 0)",
-        "sourceUpdatedAt": "2026-11-27 07:45:00"
-      },
+      "state": "관측 불가",
+      "fact": null,
       "deviations": [],
-      "reason": null,
+      "reason": "최근 수집 실패: TypeError: fetch failed",
       "lastOkAt": "2026-12-21T05:19:53.480Z",
       "pageUrl": "https://travel.gc.ca/destinations/south-korea",
       "url": "https://data.international.gc.ca/travel-voyage/index-updated.json",
@@ -95,7 +87,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T05:19:54.454Z",
+      "lastOkAt": "2026-12-21T07:47:21.979Z",
       "pageUrl": "https://www.anzen.mofa.go.jp/",
       "url": "https://www.ezairyu.mofa.go.jp/opendata/country/0082L.xml",
       "attribution": "出典：外務省 海外安全情報オープンデータ（징후관측소가 위험 단계 항목만 추출·가공）"
@@ -112,7 +104,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T05:19:54.681Z",
+      "lastOkAt": "2026-12-21T07:47:22.429Z",
       "pageUrl": "https://www.nederlandwereldwijd.nl/reisadvies/zuid-korea",
       "url": "https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/KOR/traveladvice?output=json",
       "attribution": "Bron: Ministerie van Buitenlandse Zaken (NederlandWereldwijd)"
@@ -129,7 +121,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T05:19:55.002Z",
+      "lastOkAt": "2026-12-21T07:47:23.190Z",
       "pageUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "attribution": "Source: European Union Aviation Safety Agency (EASA), Conflict Zone Information Bulletins"
@@ -151,7 +143,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-21T05:19:55.172Z",
+      "lastOkAt": "2026-12-21T07:47:23.375Z",
       "pageUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "url": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "attribution": "Source: U.S. Federal Aviation Administration, Prohibitions, Restrictions and Notices"
