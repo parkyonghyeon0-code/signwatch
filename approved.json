@@ -1,6 +1,6 @@
 {
   "approvedBy": "자동 갱신",
-  "approvedAt": "2026-12-29T13:25:06.946Z",
+  "approvedAt": "2026-12-29T19:18:37.508Z",
   "reason": "조건부 자동 갱신: 모든 자료 정상 관측, 이전 승인과 같은 내용 (2027-01-04T00:00:00+09:00까지 운영)",
   "autoApproved": true,
   "humanApproval": {
@@ -8,8 +8,8 @@
     "approvedAt": "2026-12-22T03:47:05.295Z"
   },
   "basedOn": {
-    "statusUpdatedAt": "2026-12-29T13:25:06.787Z",
-    "indexUpdatedAt": "2026-12-29T13:25:06.833Z",
+    "statusUpdatedAt": "2026-12-29T19:18:37.378Z",
+    "indexUpdatedAt": "2026-12-29T19:18:37.417Z",
     "baselineApprovedAt": "2026-12-13"
   },
   "notice": "공식 경보(재난문자 등)가 아닌 민간 참고 서비스입니다. 단계는 전쟁 발생 확률이 아닙니다.",
@@ -44,7 +44,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-29T13:24:58.223Z",
+      "lastOkAt": "2026-12-29T19:17:50.177Z",
       "pageUrl": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/south-korea-travel-advisory.html",
       "url": "https://cadataapi.state.gov/api/XMLTravelAdvisories",
       "attribution": "U.S. Department of State, Travel Advisories"
@@ -62,7 +62,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-29T13:24:59.834Z",
+      "lastOkAt": "2026-12-29T19:17:50.945Z",
       "pageUrl": "https://www.gov.uk/foreign-travel-advice/south-korea",
       "url": "https://www.gov.uk/api/content/foreign-travel-advice/south-korea",
       "attribution": "UK Foreign, Commonwealth & Development Office (Open Government Licence v3.0)"
@@ -79,7 +79,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-29T13:24:59.973Z",
+      "lastOkAt": "2026-12-29T19:17:51.279Z",
       "pageUrl": "https://travel.gc.ca/destinations/south-korea",
       "url": "https://data.international.gc.ca/travel-voyage/index-updated.json",
       "attribution": "Contains information licensed under the Open Government Licence – Canada (Global Affairs Canada, Travel Advice and Advisories)"
@@ -95,7 +95,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-29T13:25:00.400Z",
+      "lastOkAt": "2026-12-29T19:17:52.357Z",
       "pageUrl": "https://www.anzen.mofa.go.jp/",
       "url": "https://www.ezairyu.mofa.go.jp/opendata/country/0082L.xml",
       "attribution": "出典：外務省 海外安全情報オープンデータ（징후관측소가 위험 단계 항목만 추출·가공）"
@@ -112,7 +112,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-29T13:25:00.853Z",
+      "lastOkAt": "2026-12-29T19:17:53.246Z",
       "pageUrl": "https://www.nederlandwereldwijd.nl/reisadvies/zuid-korea",
       "url": "https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/KOR/traveladvice?output=json",
       "attribution": "Bron: Ministerie van Buitenlandse Zaken (NederlandWereldwijd)"
@@ -129,7 +129,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-29T13:25:01.367Z",
+      "lastOkAt": "2026-12-29T19:17:54.475Z",
       "pageUrl": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs",
       "attribution": "Source: European Union Aviation Safety Agency (EASA), Conflict Zone Information Bulletins"
@@ -151,7 +151,7 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-29T13:25:01.492Z",
+      "lastOkAt": "2026-12-29T19:17:54.766Z",
       "pageUrl": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "url": "https://www.faa.gov/air_traffic/publications/us_restrictions",
       "attribution": "Source: U.S. Federal Aviation Administration, Prohibitions, Restrictions and Notices"
@@ -167,22 +167,22 @@
       },
       "deviations": [],
       "reason": null,
-      "lastOkAt": "2026-12-29T11:08:33.314Z",
+      "lastOkAt": "2026-12-29T19:18:17.581Z",
       "pageUrl": "https://www.data.go.kr/data/15140153/openapi.do",
       "url": "https://www.data.go.kr/data/15140153/openapi.do",
       "attribution": "출처: 인천국제공항공사, 항공기 운항 현황 상세 조회 (공공데이터포털)"
     }
   ],
   "flights": {
-    "serviceDate": "2026-12-29",
-    "collectedAt": "2026-12-29T11:08:27.463Z",
+    "serviceDate": "2026-12-30",
+    "collectedAt": "2026-12-29T19:18:10.392Z",
     "attribution": "출처: 인천국제공항공사, 항공기 운항 현황 상세 조회 (공공데이터포털)",
     "url": "https://www.data.go.kr/data/15140153/openapi.do",
     "countries": [
       {
         "code": "US",
         "name": "미국",
-        "scheduled": 18,
+        "scheduled": 20,
         "cancelled": 0,
         "low": 18,
         "high": 22,
@@ -200,7 +200,7 @@
       {
         "code": "CN",
         "name": "중국",
-        "scheduled": 141,
+        "scheduled": 142,
         "cancelled": 0,
         "low": 126,
         "high": 145,
@@ -218,7 +218,7 @@
       {
         "code": "FR",
         "name": "프랑스",
-        "scheduled": 2,
+        "scheduled": 0,
         "cancelled": 0,
         "low": 0,
         "high": 2,
@@ -227,8 +227,8 @@
       {
         "code": "EU",
         "name": "유럽 주요국",
-        "scheduled": 10,
-        "cancelled": 2,
+        "scheduled": 12,
+        "cancelled": 0,
         "low": 6,
         "high": 12,
         "flag": "평소 범위"
